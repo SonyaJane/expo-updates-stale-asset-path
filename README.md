@@ -83,7 +83,10 @@ Android 16 emulator (arm64, Google APIs image).
   → Caused by: Unable to download asset from url: file:///android_res/raw/assets_a_sample.ttf
   ```
 
-- It is the same on every later launch.
+- It is the same on every later launch. The screen, after the button is pressed:
+
+  <img src="docs/binary-b-after-upgrade.png" width="270" alt="Binary B after the upgrade: asset.uri at startup is binary A's path, and the result is FAILED, Unable to download asset from url">
+
 - The database (`adb root`, then pull `/data/data/com.example.staleassetpath/databases/updates.db` and its `-wal`
   file) has one row for the asset. It is linked to both embedded updates and still holds binary A's path (the
   update ids are made at build time, so yours will differ):
