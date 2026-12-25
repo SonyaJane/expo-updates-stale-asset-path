@@ -5,7 +5,7 @@ import * as Updates from 'expo-updates';
 
 // Tag `binary-a`: the file is at ./assets/a/sample.ttf (res/raw/assets_a_sample.ttf).
 // Tag `binary-b`: the same file, same bytes, moved to ./assets/b/sample.ttf (res/raw/assets_b_sample.ttf).
-const asset = Asset.fromModule(require('./assets/a/sample.ttf'));
+const asset = Asset.fromModule(require('./assets/b/sample.ttf'));
 
 // What JS was given for this asset before anything is loaded.
 const uriAtStartup = asset.uri;
@@ -24,7 +24,7 @@ export default function App() {
 
   return (
     <ScrollView contentContainerStyle={styles.container}>
-      <Text style={styles.title}>BINARY A</Text>
+      <Text style={styles.title}>BINARY B</Text>
       <Text style={styles.label}>expo-updates</Text>
       <Text style={styles.value}>
         enabled: {String(Updates.isEnabled)}, embedded launch: {String(Updates.isEmbeddedLaunch)}
